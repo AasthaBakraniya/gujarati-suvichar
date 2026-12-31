@@ -19,7 +19,7 @@ async function generateSuvichar(specialDay) {
     const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
         method: "POST",
         headers: {
-            "Authorization": "Bearer yourownapikey", "Content-Type": "application/json"
+            "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json"
         },
         body: JSON.stringify({
             model: "anthropic/claude-sonnet-5",
@@ -55,10 +55,11 @@ Rules:
 `;
 
     try {
+const apiKey = "YOUR_OPENROUTER_API_KEY";
         const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
             method: "POST",
             headers: {
-                "Authorization": "Bearer yourownapikey", "Content-Type": "application/json"
+                "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json"
             },
             body: JSON.stringify({
                 model: "anthropic/claude-sonnet-5",
